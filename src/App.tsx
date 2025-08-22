@@ -1,5 +1,5 @@
 import { Container, SectionContainer } from "./components";
-import { AboutUsSection, HeroSection } from "./sections";
+import { AboutUsSection, HeroSection, ServicesSection } from "./sections";
 
 export const App = () => {
   return (
@@ -8,6 +8,7 @@ export const App = () => {
       <Container>
         <SectionContainer>
           <AboutUsSection />
+          <ServicesSection />
         </SectionContainer>
       </Container>
     </div>

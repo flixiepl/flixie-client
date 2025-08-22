@@ -6,6 +6,7 @@ import { useLanguage } from "../hooks/useLanguage";
 export const AboutUsSection = () => {
   const { t } = useLanguage();
 
+  const heading_prefix = "about-us.heading";
   const advantages: { title: string; description: string }[] = t(
     "about-us.advantages"
   );
@@ -13,10 +14,10 @@ export const AboutUsSection = () => {
   return (
     <div>
       <SectionHeading
-        title={t("about-us.heading.title")}
+        title={t(`${heading_prefix}.title`)}
         description={{
-          regular: t("about-us.heading.description.regular"),
-          accent: t("about-us.heading.description.accent"),
+          regular: t(`${heading_prefix}.description.regular`),
+          accent: t(`${heading_prefix}.description.accent`),
         }}
       />
       <div className="flex items-start gap-[20px]">
