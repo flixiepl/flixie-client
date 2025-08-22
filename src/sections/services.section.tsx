@@ -12,9 +12,8 @@ export const ServicesSection = () => {
   const { t } = useLanguage();
 
   const heading_prefix = "services.heading";
-  const services: { title: string; description: string }[] = t(
-    "services.service-items"
-  );
+  const services: { title: string; description: string }[] =
+    t("services.items");
   const images = [
     ServiceItemImg1,
     ServiceItemImg2,
