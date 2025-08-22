@@ -20,6 +20,10 @@ export default {
         },
         ".text-accent": {
           background: "linear-gradient(-98deg, #61C1B3 100%, #3BBAA8 100%)",
+          "-webkit-background-clip": "text",
+          "background-clip": "text",
+          "-webkit-text-fill-color": "transparent",
+          color: "transparent",
         },
       };
       addUtilities(newUtilities);
