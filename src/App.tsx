@@ -1,3 +1,9 @@
+import { HeroSection } from "./sections/hero.section";
+
 export const App = () => {
-  return <div>App</div>;
+  return (
+    <div>
+      <HeroSection />
+    </div>
+  );
 };
