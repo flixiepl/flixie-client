@@ -6,6 +6,7 @@ import {
   ServicesSection,
   WorkProcessSection,
 } from "./sections";
+import { PricesSection } from "./sections/prices.section";
 
 export const App = () => {
   return (
@@ -17,6 +18,7 @@ export const App = () => {
           <ServicesSection />
           <WorkProcessSection />
           <PortfolioSection />
+          <PricesSection />
         </SectionContainer>
       </Container>
     </div>

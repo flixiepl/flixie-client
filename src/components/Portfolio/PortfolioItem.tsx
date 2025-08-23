@@ -83,7 +83,7 @@ export const PortfolioItem = ({ label, description, images }: Props) => {
   }, [isDragging]);
 
   return (
-    <div className="flex flex-col gap-[15px] flex-1 min-w-[calc(30%-10px)] max-w-[calc(30%-10px)] w-[400px]">
+    <div className="flex flex-col gap-[15px] flex-1 min-w-[calc(30%-25px)] max-w-[calc(30%-25px)] w-[400px]">
       {/* Image comparison container */}
       <div
         ref={containerRef}
