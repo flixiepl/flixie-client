@@ -1,13 +1,194 @@
 {
   "insta": "@flixie.clean",
   "navbar": {
-    "links": ["О нас!!", "Наши услуги", "Процесс работы", "Портфолио", "Цены"],
-    "btn": "Оформить заказ"
+    "links": ["O nas", "Nasze usługi", "Proces pracy", "Portfolio", "Ceny"],
+    "btn": "Złóż zamówienie",
+    "info": {
+      "time": "Codziennie od 8:00 - 20:00",
+      "phone": "+48 792 324 941"
+    }
   },
   "hero": {
-    "title": "Профессиональная чистка мебели и матрасов. Ваша мебель как новая за 2 часа!",
-    "description": "Удаляем до 100% пятен, грязи и запахов. Используем ECO-средства безопасные для детей и животных.",
-    "btn": "Заказать чистку прямо сейчас!",
-    "btn-description": "Скидка 10% подписчикам Instagram"
+    "title": "Profesjonalne czyszczenie mebli i materacy. Twoje meble jak nowe w 2 godziny!",
+    "description": "Usuwamy do 100% plam, brudu i zapachów. Używamy środków ECO bezpiecznych dla dzieci i zwierząt.",
+    "btn": "Zamów czyszczenie już teraz!",
+    "btn-description": "Zniżka 10% dla obserwatorów Instagram"
+  },
+  "about-us": {
+    "heading": {
+      "title": "Nasze podejście",
+      "description": {
+        "regular": "Co wyróżnia nas",
+        "accent": "od innych?"
+      }
+    },
+    "advantages": [
+      {
+        "title": "Bezpłatny dojazd",
+        "description": "Własny transport z każdego zakątka miasta"
+      },
+      {
+        "title": "Środki ECO",
+        "description": "Bezpieczne dla dzieci i zwierząt domowych"
+      },
+      {
+        "title": "Ekstremalne czyszczenie",
+        "description": "Pracujemy 7 dni w tygodniu, nawet wieczorem!"
+      }
+    ]
+  },
+  "services": {
+    "heading": {
+      "title": "Usługi, które świadczymy",
+      "description": {
+        "regular": "Znajdziemy wyjście z",
+        "accent": "każdej sytuacji"
+      }
+    },
+    "items": [
+      {
+        "title": "Czyszczenie mebli",
+        "description": "Profesjonalne czyszczenie mebli tapicerowanych z kurzu, plam i zapachów przy użyciu środków bezpiecznych dla zdrowia i tkanin. Przywracamy świeżość i wygląd sof, foteli i krzeseł."
+      },
+      {
+        "title": "Czyszczenie materacy",
+        "description": "Głębokie czyszczenie i dezynfekcja materacy z kurzu, bakterii, roztoczy i nieprzyjemnych zapachów. Pomagamy przedłużyć żywotność materaca i zapewnić zdrowy sen."
+      },
+      {
+        "title": "Siedzenia samochodowe",
+        "description": "Czyszczenie i odświeżanie wnętrza samochodu, usuwanie plam, kurzu i zapachów z siedzeń i tapicerki. Używamy delikatnych i skutecznych środków dla każdego rodzaju materiałów."
+      },
+      {
+        "title": "Sprzątanie po zwierzętach domowych",
+        "description": "Usuwanie sierści, zapachów, śladów pazurów i plam pozostawionych przez zwierzęta. Specjalne środki hipoalergiczne, bezpieczne dla zwierząt i ludzi."
+      },
+      {
+        "title": "Sprzątanie plam i zabrudzeń po dzieciach",
+        "description": "Bezpieczne czyszczenie mebli, dywanów i tekstyliów ze śladów jedzenia, napojów, farb i innych dziecięcych \"niespodzianek\". Używamy wyłącznie nietoksycznych środków, odpowiednich dla domu z dziećmi."
+      }
+    ]
+  },
+  "work-process": {
+    "heading": {
+      "title": "Jak to wygląda?",
+      "description": {
+        "regular": "Skuteczny proces pracy, z którego",
+        "accent": "jesteśmy dumni"
+      }
+    },
+    "steps": [
+      {
+        "title": "Ocena",
+        "description": "Specjalista ocenia zabrudzenia i informuje o oczekiwanym rezultacie."
+      },
+      {
+        "title": "Przygotowanie",
+        "description": "Chronimy podłogę i meble, przygotowujemy profesjonalny sprzęt."
+      },
+      {
+        "title": "Wstępne przetwarzanie",
+        "description": "Nakładamy specjalne środki do zmiękczania zabrudzeń."
+      },
+      {
+        "title": "Głębokie czyszczenie",
+        "description": "Profesjonalny sprzęt + środki ECO usuwają cały brud."
+      },
+      {
+        "title": "Wykończenie",
+        "description": "Suszenie za pomocą specjalnego sprzętu, końcowa kontrola."
+      }
+    ],
+    "time-duration": "Czas pracy: od 1 do 3 godzin w zależności od zakresu"
+  },
+  "portfolio": {
+    "heading": {
+      "title": "Co już zrobiliśmy?",
+      "description": {
+        "regular": "Portfolio, które mówi",
+        "accent": "samo za siebie"
+      }
+    },
+    "item-labels": [
+      "Czyszczenie sofy",
+      "Czyszczenie sofy",
+      "Czyszczenie sofy",
+      "Czyszczenie sofy",
+      "Czyszczenie sofy",
+      "Czyszczenie sofy"
+    ],
+    "item-description": "Przed / po"
+  },
+  "prices": {
+    "heading": {
+      "title": "Koszt usług",
+      "description": {
+        "regular": "Przejrzyste ceny",
+        "accent": "bez ukrytych dopłat"
+      }
+    },
+    "items": [
+      {
+        "label": "Sofa 3-osobowa (1,8 - 2,5m)",
+        "price": "od 170 zł"
+      },
+      {
+        "label": "Sofa 2-osobowa (do 1,8m)",
+        "price": "od 150 zł"
+      },
+      {
+        "label": "Łóżko z miękkim zagłówkiem",
+        "price": "od 150 zł"
+      },
+      {
+        "label": "Fotel",
+        "price": "od 100 zł"
+      },
+      {
+        "label": "Krzesło biurowe",
+        "price": "od 40 zł"
+      },
+      {
+        "label": "Część rozkładana sofy",
+        "price": "od 30 zł"
+      },
+      {
+        "label": "Puf",
+        "price": "od 30 zł"
+      },
+      {
+        "label": "Krzesło z miękkim oparciem",
+        "price": "od 25 zł"
+      },
+      {
+        "label": "Krzesło bez miękkiego oparcia",
+        "price": "od 15 zł"
+      }
+    ],
+    "description": "Koszt podany za podstawowe czyszczenie. Ostateczna cena zależy od stopnia zabrudzenia i materiału."
+  },
+  "contact": {
+    "heading": {
+      "title": "Zamów czyszczenie już teraz!",
+      "description": "Doradzimy Ci we wszystkich kwestiach związanych z czyszczeniem mebli, materacy i innych.\nPracujemy codziennie od 8:00 do 20:00."
+    },
+    "form": {
+      "title": "Formularz kontaktowy",
+      "fields": {
+        "name": "Imię",
+        "phone": "Telefon",
+        "description": "Co Cię interesuje?"
+      },
+      "btn": "Wyślij"
+    }
+  },
+  "footer": {
+    "links": [
+      "Nasze zalety",
+      "Nasze Usługi",
+      "Proces pracy",
+      "Portfolio",
+      "Ceny"
+    ],
+    "info": "Przyjmowanie i obsługa zamówień:\ncodziennie od 8:00 do 20:00"
   }
 }

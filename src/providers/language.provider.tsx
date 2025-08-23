@@ -7,7 +7,7 @@ interface Props {
 }
 
 export function LanguageProvider({ children }: Props) {
-  const [language, setLanguage] = useState("ru");
+  const [language, setLanguage] = useState("pl");
 
   const t = (key: string) => {
     const keys = key.split(".");
