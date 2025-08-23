@@ -1,0 +1,15 @@
+<svg width="46" height="44" viewBox="0 0 46 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<ellipse cx="23" cy="22" rx="23" ry="22" fill="white"/>
+<path d="M7.57358 22.4076C7.29307 22.2083 7.29308 21.7917 7.57358 21.5924L15.9604 15.6329C16.2914 15.3976 16.75 15.6343 16.75 16.0405L16.75 27.9595C16.75 28.3657 16.2914 28.6024 15.9604 28.3671L7.57358 22.4076Z" fill="url(#paint0_linear_25_100)"/>
+<path d="M38.4264 21.5924C38.7069 21.7917 38.7069 22.2083 38.4264 22.4076L30.0396 28.3671C29.7086 28.6024 29.25 28.3657 29.25 27.9595L29.25 16.0405C29.25 15.6343 29.7086 15.3976 30.0396 15.6329L38.4264 21.5924Z" fill="url(#paint1_linear_25_100)"/>
+<defs>
+<linearGradient id="paint0_linear_25_100" x1="18.7" y1="30" x2="18.0689" y2="13.6235" gradientUnits="userSpaceOnUse">
+<stop stop-color="#61C1B3"/>
+<stop offset="1" stop-color="#3BBAA8"/>
+</linearGradient>
+<linearGradient id="paint1_linear_25_100" x1="27.3" y1="14" x2="27.9311" y2="30.3765" gradientUnits="userSpaceOnUse">
+<stop stop-color="#61C1B3"/>
+<stop offset="1" stop-color="#3BBAA8"/>
+</linearGradient>
+</defs>
+</svg>

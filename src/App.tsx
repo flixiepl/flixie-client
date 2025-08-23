@@ -2,6 +2,7 @@ import { Container, SectionContainer } from "./components";
 import {
   AboutUsSection,
   HeroSection,
+  PortfolioSection,
   ServicesSection,
   WorkProcessSection,
 } from "./sections";
@@ -15,6 +16,7 @@ export const App = () => {
           <AboutUsSection />
           <ServicesSection />
           <WorkProcessSection />
+          <PortfolioSection />
         </SectionContainer>
       </Container>
     </div>
