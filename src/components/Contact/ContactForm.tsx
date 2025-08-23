@@ -25,8 +25,8 @@ export const ContactForm = () => {
   const form_fields: any[] = Object.entries(t(`${form_prefix}.fields`));
 
   return (
-    <div className="shadow-header rounded-[15px] bg-white max-w-[528px] p-[30px] flex flex-col justify-center w-full">
-      <div className="text-[28px] font-semibold leading-[31px] mb-[30px] text-center">
+    <div className="shadow-header rounded-[15px] bg-white max-w-[500px] p-[30px] flex flex-col justify-center w-full">
+      <div className="text-[24px] font-semibold leading-[31px] mb-[30px] text-center">
         {t(`${form_prefix}.title`)}
       </div>
       <form

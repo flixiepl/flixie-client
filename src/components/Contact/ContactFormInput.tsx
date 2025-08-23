@@ -15,7 +15,7 @@ export const ContactFormInput = ({
 }: Props) => {
   const input_render = () => {
     const class_names =
-      "text-[18px] h-[45px] border border-[#9e9e9e] rounded-[10px] px-[10px] py-[5px] focus:border-[#3BBAA8] transition-colors";
+      "text-[16px] h-[45px] border border-[#9e9e9e] rounded-[10px] px-[10px] py-[5px] focus:border-[#3BBAA8] transition-colors";
 
     if (input_name === "description") {
       return (
@@ -35,7 +35,7 @@ export const ContactFormInput = ({
 
   return (
     <div className="flex flex-col gap-[5px]">
-      <label className="text-[20px] font-semibold leading-[24px] ml-[5px]">
+      <label className="text-[18px] font-semibold leading-[24px] ml-[5px]">
         {label}
       </label>
       {input_render()}

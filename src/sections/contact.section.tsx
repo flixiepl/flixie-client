@@ -13,11 +13,11 @@ export const ContactSection = () => {
       <ThickLine />
       <div className="pt-[50px] pb-[120px]">
         <Container>
-          <div className="mx-auto text-center flex flex-col items-center gap-[20px] mb-[100px]">
-            <div className="text-[36px] font-semibold leading-[44px]">
+          <div className="mx-auto text-center flex flex-col items-center gap-[10px] mb-[100px]">
+            <div className="text-[32px] font-semibold leading-[44px]">
               {t(`${heading_prefix}.title`)}
             </div>
-            <div className="text-[22px] leading-[27px] whitespace-pre-line">
+            <div className="text-[18px] leading-[27px] whitespace-pre-line">
               {t(`${heading_prefix}.description`)}
             </div>
           </div>
@@ -25,7 +25,7 @@ export const ContactSection = () => {
             <ContactForm />
             <img
               src={FoxContactImg}
-              className="absolute top-[50px] right-[507px] z-1"
+              className="absolute top-[50px] right-[480px] z-1"
             />
           </div>
         </Container>
