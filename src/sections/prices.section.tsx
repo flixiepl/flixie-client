@@ -31,7 +31,7 @@ export const PricesSection = () => {
   ];
 
   return (
-    <div className="pb-[75px]">
+    <div className="pb-[5px]">
       <SectionHeading
         title={t(`${heading_prefix}.title`)}
         description={{
