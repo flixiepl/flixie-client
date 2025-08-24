@@ -5,5 +5,5 @@ interface Props {
 }
 
 export const SectionContainer = ({ children }: Props) => {
-  return <div className="pt-[50px] pb-[70px]">{children}</div>;
+  return <div className="py-[30px] md:pt-[50px] md:pb-[70px]">{children}</div>;
 };

@@ -1,6 +1,6 @@
-// import { Container, SectionContainer } from "./components";
+import { Container, SectionContainer } from "./components";
 import {
-  // AboutUsSection,
+  AboutUsSection,
   // ContactSection,
   // FooterSection,
   // PortfolioSection,
@@ -14,17 +14,17 @@ export const App = () => {
   return (
     <>
       <HeroSection />
-      {/* <Container>
+      <Container>
         <SectionContainer>
           <AboutUsSection />
-          <ServicesSection />
-          <WorkProcessSection />
-          <PortfolioSection />
-          <PricesSection />
+          {/* <ServicesSection /> */}
+          {/* <WorkProcessSection /> */}
+          {/* <PortfolioSection /> */}
+          {/* <PricesSection /> */}
         </SectionContainer>
       </Container>
-      <ContactSection />
-      <FooterSection /> */}
+      {/* <ContactSection /> */}
+      {/* <FooterSection /> */}
     </>
   );
 };

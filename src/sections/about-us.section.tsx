@@ -20,7 +20,7 @@ export const AboutUsSection = () => {
           accent: t(`${heading_prefix}.description.accent`),
         }}
       />
-      <div className="flex items-start gap-[20px]">
+      <div className="flex flex-col md:flex-row items-stretch max-w-[500px] md:max-w-fit gap-[15px] md:gap-[20px]">
         {advantages.map((a, idx) => (
           <Advantage
             key={idx}
