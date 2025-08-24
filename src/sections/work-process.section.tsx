@@ -19,8 +19,8 @@ export const WorkProcessSection = () => {
           accent: t(`${heading_prefix}.description.accent`),
         }}
       />
-      <div className="flex flex-col md:flex-row gap-[40px] md:gap-[80px] items-center border-[1px] border-[#3BBAA8] rounded-[20px] p-[15px] md:p-[40px] w-fit mx-auto">
-        <div className="flex flex-col gap-[25px] md:gap-[35px] max-w-[400px]">
+      <div className="flex flex-col lg:flex-row gap-[40px] md:gap-[80px] items-center border-[1px] border-[#3BBAA8] rounded-[20px] p-[15px] md:p-[40px] w-fit mx-auto">
+        <div className="flex flex-col gap-[25px] lg:gap-[35px] w-full lg:max-w-[400px]">
           {work_steps.map((step, idx) => {
             return (
               <WorkStep
@@ -35,7 +35,7 @@ export const WorkProcessSection = () => {
             {t("work-process.time-duration")}
           </div>
         </div>
-        <div className="w-full h-[200px] md:w-[600px] md:h-[420px] rounded-[20px] border-[1px] border-[#3BBAA8]"></div>
+        <div className="aspect-[4/3] w-full lg:w-[550px] rounded-[20px] border-[1px] border-[#3BBAA8]"></div>
       </div>
       <ThinLine />
     </div>
