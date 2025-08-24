@@ -12,7 +12,7 @@ export const HeroSection = () => {
       <Container>
         <Navbar />
         <div>
-          <div className="text-[46px] font-semibold mb-[40px] max-w-[800px] leading-[56px]">
+          <div className="text-[46px] font-semibold mb-[40px] 2xl:max-w-[800px] xl:max-w-[700px] lg:max-w-[600px] leading-[56px]">
             {t("hero.title")}
           </div>
           <div className="mb-[40px] max-w-[550px] text-[16px] leading-[19px]">
@@ -31,7 +31,7 @@ export const HeroSection = () => {
           </div>
           <img
             src={FoxWelcomeImg}
-            className="absolute bottom-[-17px] right-[-10px] rotate-1 h-[480px]"
+            className="absolute bottom-[-17px] 2xl:right-[-10px] rotate-1 2xl:h-[480px] xl:h-[450px] xl:right-[60px] lg:h-[420px] lg:right-[20px] sm:hidden lg:block"
           />
         </div>
       </Container>

@@ -18,6 +18,7 @@
     scroll-behavior: smooth;
     @apply font-body text-black;
     font-size: 16px;
+    overflow-x: hidden;
   }
 
   img {

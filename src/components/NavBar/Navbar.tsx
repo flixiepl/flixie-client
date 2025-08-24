@@ -7,7 +7,7 @@ export const Navbar = () => {
 
   return (
     <>
-      <div className="bg-[rgba(255,255,255,0.45)] shadow-header rounded-[18px] max-w-[1300px] mb-[170px] mx-auto relative">
+      <div className="bg-[rgba(255,255,255,0.45)] shadow-header rounded-[18px] max-w-[1300px] 2xl:mb-[170px] xl:mb-[140px] sm:mb-[100px] mx-auto relative">
         <div className="p-[8px] pl-[40px] flex items-center justify-between">
           <img src={LogoBlackImg} className="max-h-[24px]" />
           <NavLinks />

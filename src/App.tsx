@@ -1,20 +1,20 @@
-import { Container, SectionContainer } from "./components";
+// import { Container, SectionContainer } from "./components";
 import {
-  AboutUsSection,
-  ContactSection,
-  FooterSection,
+  // AboutUsSection,
+  // ContactSection,
+  // FooterSection,
+  // PortfolioSection,
+  // PricesSection,
+  // ServicesSection,
+  // WorkProcessSection,
   HeroSection,
-  PortfolioSection,
-  PricesSection,
-  ServicesSection,
-  WorkProcessSection,
 } from "./sections";
 
 export const App = () => {
   return (
     <>
       <HeroSection />
-      <Container>
+      {/* <Container>
         <SectionContainer>
           <AboutUsSection />
           <ServicesSection />
@@ -24,7 +24,7 @@ export const App = () => {
         </SectionContainer>
       </Container>
       <ContactSection />
-      <FooterSection />
+      <FooterSection /> */}
     </>
   );
 };

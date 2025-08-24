@@ -6,6 +6,8 @@ interface Props {
 
 export const Container = ({ children }: Props) => {
   return (
-    <div className="w-[1500px] mx-auto px-[50px] relative">{children}</div>
+    <div className="max-w-[1500px] w-full mx-auto px-[50px] relative">
+      {children}
+    </div>
   );
 };
