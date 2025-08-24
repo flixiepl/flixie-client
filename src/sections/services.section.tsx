@@ -23,7 +23,7 @@ export const ServicesSection = () => {
   ];
 
   return (
-    <div>
+    <div id="services">
       <SectionHeading
         title={t(`${heading_prefix}.title`)}
         description={{

@@ -11,7 +11,10 @@ export const ContactSection = () => {
   return (
     <div className="bg-yellow">
       <ThickLine />
-      <div className="pt-[30px] pb-[50px] md:pt-[50px] md:pb-[120px]">
+      <div
+        id="contact"
+        className="pt-[30px] pb-[50px] md:pt-[50px] md:pb-[120px]"
+      >
         <Container>
           <div className="mx-auto text-center flex flex-col items-center gap-[20px] md:gap-[10px] mb-[50px] md:mb-[100px]">
             <div className="font-semibold text-[20px] leading-[24px] md:text-[32px] md:leading-[44px]">

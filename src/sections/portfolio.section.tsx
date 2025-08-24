@@ -34,7 +34,7 @@ export const PortfolioSection = () => {
   const image_cursor = PortfolioCursor;
 
   return (
-    <div>
+    <div id="portfolio">
       <SectionHeading
         title={t(`${heading_prefix}.title`)}
         description={{

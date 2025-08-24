@@ -1,8 +1,32 @@
 {
   "insta": "@flixie.clean",
   "navbar": {
-    "links": ["О нас", "Наши услуги", "Процесс работы", "Портфолио", "Цены"],
-    "btn": "Оформить заказ",
+    "links": [
+      {
+        "label": "О нас",
+        "id_target": "about"
+      },
+      {
+        "label": "Наши услуги",
+        "id_target": "services"
+      },
+      {
+        "label": "Процесс работы",
+        "id_target": "work-process"
+      },
+      {
+        "label": "Портфолио",
+        "id_target": "portfolio"
+      },
+      {
+        "label": "Цены",
+        "id_target": "prices"
+      }
+    ],
+    "btn": {
+      "label": "Оформить заказ",
+      "id_target": "contact"
+    },
     "info": {
       "time": "Ежедневно с 8:00 - 20:00",
       "phone": "+48 792 324 941"
@@ -183,11 +207,26 @@
   },
   "footer": {
     "links": [
-      "Наши преимущества",
-      "Наши Услуги",
-      "Процесс работы",
-      "Портфолио",
-      "Цены"
+      {
+        "label": "Наши преимущества",
+        "id_target": "about"
+      },
+      {
+        "label": "Наши услуги",
+        "id_target": "services"
+      },
+      {
+        "label": "Процесс работы",
+        "id_target": "work-process"
+      },
+      {
+        "label": "Портфолио",
+        "id_target": "portfolio"
+      },
+      {
+        "label": "Цены",
+        "id_target": "prices"
+      }
     ],
     "info": "Прием и обработка заказов:\nежедневно с 8:00 до 20:00"
   }

@@ -33,15 +33,18 @@ export const Navbar = () => {
 
           {/* Desktop NavLinks */}
           <div className="hidden lg:block">
-            <NavLinks />
+            <NavLinks setIsMobileMenuOpen={setIsMobileMenuOpen} />
           </div>
 
           {/* Desktop controls */}
           <div className="hidden lg:flex items-center gap-[15px]">
             <NavSelect />
-            <button className="px-[30px] py-[8px] text-white bg-accent rounded-[11px] font-medium">
-              {t("navbar.btn")}
-            </button>
+            <a
+              href={`#${t("navbar.btn.id_target")}`}
+              className="px-[30px] py-[8px] text-white bg-accent rounded-[11px] font-medium"
+            >
+              {t("navbar.btn.label")}
+            </a>
           </div>
 
           {/* Mobile hamburger */}
@@ -91,17 +94,30 @@ export const Navbar = () => {
 
           {/* Menu Content */}
           <div className="flex flex-1 flex-col">
-            <NavLinks />
-            <div className="mt-[30px] flex flex-col gap-4">
+            <NavLinks
+              isMobileMenuOpen={isMobileMenuOpen}
+              setIsMobileMenuOpen={setIsMobileMenuOpen}
+            />
+            <div className="mt-[30px] flex flex-col gap-[5px]">
               {languages.map(({ code, name }) => (
                 <button
                   key={code}
                   onClick={() => setLanguage(code)}
-                  className={`text-left text-[18px] font-medium px-[4px] ${
-                    language === code ? "text-accent" : "text-gray-400"
+                  className={`text-left text-[18px] leading-[22px] font-medium w-full py-[12px] px-[15px] rounded-[5px] ${
+                    language === code
+                      ? " bg-[rgba(115,219,202,0.2)]"
+                      : "bg-white"
                   }`}
                 >
-                  {name}
+                  <div
+                    className={`${
+                      language === code
+                        ? "text-accent bg-black"
+                        : "text-gray-400"
+                    }`}
+                  >
+                    {name}
+                  </div>
                 </button>
               ))}
             </div>
@@ -109,9 +125,13 @@ export const Navbar = () => {
 
           {/* Bottom Button */}
           <div className="flex justify-center">
-            <button className="px-16 py-3 text-white bg-accent rounded-[11px] font-medium">
-              {t("navbar.btn")}
-            </button>
+            <a
+              href={`#${t("navbar.btn.id_target")}`}
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="px-16 py-3 text-white bg-accent rounded-[11px] font-medium"
+            >
+              {t("navbar.btn.label")}
+            </a>
           </div>
         </div>
       )}

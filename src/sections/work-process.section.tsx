@@ -11,7 +11,7 @@ export const WorkProcessSection = () => {
     t("work-process.steps");
 
   return (
-    <div>
+    <div id="work-process">
       <SectionHeading
         title={t(`${heading_prefix}.title`)}
         description={{

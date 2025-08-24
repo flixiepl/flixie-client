@@ -31,7 +31,7 @@ export const PricesSection = () => {
   ];
 
   return (
-    <div className="pb-[5px]">
+    <div className="pb-[5px]" id="prices">
       <SectionHeading
         title={t(`${heading_prefix}.title`)}
         description={{
@@ -39,17 +39,19 @@ export const PricesSection = () => {
           accent: t(`${heading_prefix}.description.accent`),
         }}
       />
-      <div className="grid grid-cols-2 md:grid-cols-3 gap-x-[0px] gap-y-[30px] sm:gap-y-[40px] md:gap-x-[100px] md:gap-y-[80px] max-w-[1200px] mx-auto [&>:last-child:nth-child(odd)]:col-span-2 md:[&>:last-child:nth-child(3n+1)]:col-start-2 md:[&>:last-child:nth-child(3n+1)]:col-span-1">
-        {items.map((item, idx) => {
-          return (
+      <div className="flex flex-wrap justify-center gap-y-[30px] sm:gap-y-[40px] md:gap-y-[80px] max-w-[1200px] mx-auto">
+        {items.map((item, idx) => (
+          <div
+            key={idx}
+            className="w-1/2 md:w-1/3 flex justify-center px-[10px] md:px-[50px]"
+          >
             <PriceItem
-              key={idx}
               label={item.label}
               price={item.price}
               img={images[idx]}
             />
-          );
-        })}
+          </div>
+        ))}
       </div>
       <div className="italic text-center mt-[100px]">{description}</div>
     </div>

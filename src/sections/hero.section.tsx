@@ -19,9 +19,9 @@ export const HeroSection = () => {
             {t("hero.description")}
           </div>
           <div className="pb-[130px] md:pb-[150px] relative">
-            <button className="text-white bg-accent px-[14px] py-[15px] rounded-[10px] font-medium leading-[19px]">
+            <a className="text-white bg-accent px-[14px] py-[15px] rounded-[10px] font-medium leading-[19px]">
               {t("hero.btn")}
-            </button>
+            </a>
             <div className="flex gap-1.5 absolute md:top-[50px] md:left-[245px] left-4 top-[60px] text-center w-fit">
               <img src={LineImg} className="mt-1 hidden md:block" />
               <div className="w-[250px] leading-[19px]">

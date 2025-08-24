@@ -1,8 +1,32 @@
 {
   "insta": "@flixie.clean",
   "navbar": {
-    "links": ["O nas", "Nasze usługi", "Proces pracy", "Portfolio", "Ceny"],
-    "btn": "Złóż zamówienie",
+    "links": [
+      {
+        "label": "O nas",
+        "id_target": "about"
+      },
+      {
+        "label": "Nasze usługi",
+        "id_target": "services"
+      },
+      {
+        "label": "Proces pracy",
+        "id_target": "work-process"
+      },
+      {
+        "label": "Portfolio",
+        "id_target": "portfolio"
+      },
+      {
+        "label": "Ceny",
+        "id_target": "prices"
+      }
+    ],
+    "btn": {
+      "label": "Złóż zamówienie",
+      "id_target": "contact"
+    },
     "info": {
       "time": "Codziennie od 8:00 - 20:00",
       "phone": "+48 792 324 941"

@@ -24,7 +24,8 @@ export const FooterSection = () => {
       link: "",
     },
   ];
-  const footer_links: string[] = t("footer.links");
+  const footer_links: { label: string; id_target: string }[] =
+    t("footer.links");
 
   return (
     <div className="bg-[#2F2D29] text-white pt-[30px] pb-[25px] md:pt-[50px]">
@@ -49,8 +50,8 @@ export const FooterSection = () => {
 
             <div className="flex flex-wrap lg:justify-center lg:flex flex-col md:hidden lg:flex-row gap-[25px] lg:gap-x-[50px] lg:gap-y-[20px] items-center font-light text-[16px] leading-[20px] mx-[25px] mb-[40px] md:mb-0">
               {footer_links.map((link, idx) => (
-                <a key={idx} href="">
-                  {link}
+                <a href={`#${link.id_target}`} key={idx}>
+                  {link.label}
                 </a>
               ))}
             </div>

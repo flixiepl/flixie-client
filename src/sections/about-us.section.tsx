@@ -12,7 +12,7 @@ export const AboutUsSection = () => {
   );
 
   return (
-    <div>
+    <div id="about">
       <SectionHeading
         title={t(`${heading_prefix}.title`)}
         description={{

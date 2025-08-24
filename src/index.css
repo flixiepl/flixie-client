@@ -14,8 +14,11 @@
     outline: none;
   }
 
-  body {
+  html {
     scroll-behavior: smooth;
+  }
+
+  body {
     @apply font-body text-black;
     font-size: 16px;
     overflow-x: hidden;
