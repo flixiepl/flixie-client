@@ -27,37 +27,41 @@ export const FooterSection = () => {
   const footer_links: string[] = t("footer.links");
 
   return (
-    <div className="bg-[#2F2D29] text-white pt-[50px] pb-[25px]">
+    <div className="bg-[#2F2D29] text-white pt-[30px] pb-[25px] md:pt-[50px]">
       <Container>
-        <div className="flex flex-col gap-[15px]">
-          <div className="flex justify-between items-center">
-            <a href="/">
-              <img src={LogoWhiteImg} className="w-[100px]" />
-            </a>
-            <div className="flex gap-[50px] items-center pt-[5px] font-light">
-              <a href="">{footer_links[0]}</a>
-              <a href="">{footer_links[1]}</a>
-              <a href="">{footer_links[2]}</a>
-              <a href="">{footer_links[3]}</a>
-              <a href="">{footer_links[4]}</a>
+        <div className="flex flex-col gap-[30px] md:gap-[15px]">
+          <div className="flex flex-col md:flex-row justify-between items-center md:items-start gap-[20px] md:gap-[0px]">
+            <div className="flex flex-col items-center md:items-start gap-[15px] mb-[40px] md:mb-0">
+              <a href="/">
+                <img src={LogoWhiteImg} className="w-[100px]" />
+              </a>
+              <div className="flex gap-[10px] items-start">
+                {socials.map((s, idx) => (
+                  <SocialItem
+                    key={idx}
+                    img={s.img}
+                    link={s.link}
+                    description={s.description}
+                  />
+                ))}
+              </div>
             </div>
-            <div className="text-[26px] font-semibold leading-[29px]">
-              +48 792 324 941
-            </div>
-          </div>
-          <div className="flex justify-between items-center">
-            <div className="flex gap-[10px] items-start">
-              {socials.map((s, idx) => (
-                <SocialItem
-                  key={idx}
-                  img={s.img}
-                  link={s.link}
-                  description={s.description}
-                />
+
+            <div className="flex flex-wrap lg:justify-center lg:flex flex-col md:hidden lg:flex-row gap-[25px] lg:gap-x-[50px] lg:gap-y-[20px] items-center font-light text-[16px] leading-[20px] mx-[25px] mb-[40px] md:mb-0">
+              {footer_links.map((link, idx) => (
+                <a key={idx} href="">
+                  {link}
+                </a>
               ))}
             </div>
-            <div className="max-w-[270px] leading-[20px] text-right">
-              {t("footer.info")}
+
+            <div className="text-center md:text-right">
+              <div className="text-[22px] md:text-[26px] font-semibold leading-[29px] mb-[5px]">
+                +48 792 324 941
+              </div>
+              <div className="max-w-[270px] leading-[20px] text-[14px] md:text-[16px] font-light">
+                {t("footer.info")}
+              </div>
             </div>
           </div>
         </div>

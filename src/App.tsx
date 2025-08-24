@@ -3,7 +3,7 @@ import {
   AboutUsSection,
   ContactSection,
   HeroSection,
-  // FooterSection,
+  FooterSection,
   PortfolioSection,
   PricesSection,
   ServicesSection,
@@ -24,7 +24,7 @@ export const App = () => {
         </SectionContainer>
       </Container>
       <ContactSection />
-      {/* <FooterSection /> */}
+      <FooterSection />
     </>
   );
 };
