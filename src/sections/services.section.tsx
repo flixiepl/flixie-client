@@ -31,7 +31,7 @@ export const ServicesSection = () => {
           accent: t(`${heading_prefix}.description.accent`),
         }}
       />
-      <div className="flex flex-wrap justify-center gap-[20px]">
+      <div className="flex flex-wrap justify-center gap-[20px] md:flex-row flex-col mx-[10px] md:mx-auto">
         {services.map((a, idx) => (
           <ServiceItem
             key={idx}

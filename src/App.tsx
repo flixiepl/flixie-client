@@ -5,9 +5,9 @@ import {
   // FooterSection,
   // PortfolioSection,
   // PricesSection,
-  // ServicesSection,
   // WorkProcessSection,
   HeroSection,
+  ServicesSection,
 } from "./sections";
 
 export const App = () => {
@@ -17,7 +17,7 @@ export const App = () => {
       <Container>
         <SectionContainer>
           <AboutUsSection />
-          {/* <ServicesSection /> */}
+          <ServicesSection />
           {/* <WorkProcessSection /> */}
           {/* <PortfolioSection /> */}
           {/* <PricesSection /> */}
