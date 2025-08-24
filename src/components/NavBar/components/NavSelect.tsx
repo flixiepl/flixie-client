@@ -44,7 +44,7 @@ export const NavSelect = () => {
       </button>
 
       {isOpen && (
-        <div className="absolute top-full left-[-40%] mt-1 bg-white rounded-md shadow-lg border z-50 min-w-[80px]">
+        <div className="absolute top-full left-[-40%] mt-1 bg-white rounded-md shadow-lg border z-[60] min-w-[80px]">
           {languages.map(({ code, name }) => (
             <button
               key={code}
