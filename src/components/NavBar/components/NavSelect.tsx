@@ -33,6 +33,7 @@ export const NavSelect = () => {
     setLanguage(code);
     setIsOpen(false);
   };
+
   return (
     <div ref={dropdownRef} className="relative">
       <button
@@ -49,7 +50,7 @@ export const NavSelect = () => {
             <button
               key={code}
               onClick={() => handleSelect(code, name)}
-              className="block w-full text-center px-3 py-2 text-[16  px] hover:bg-gray-100 first:rounded-t-md last:rounded-b-md"
+              className="block w-full text-center px-3 py-2 text-[16px] hover:bg-gray-100 first:rounded-t-md last:rounded-b-md"
             >
               {name}
             </button>

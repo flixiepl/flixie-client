@@ -1,11 +1,27 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
+import CloseIcon from "../../assets/close.svg";
 import LogoBlackImg from "../../assets/logo/logo-black.svg";
 import { useLanguage } from "../../hooks/useLanguage";
+import { languages } from "../../locales";
 import { NavLinks, NavSelect } from "./";
 
 export const Navbar = () => {
-  const { t } = useLanguage();
+  const { t, language, setLanguage } = useLanguage();
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+
+  // Блокируем скролл когда меню открыто
+  useEffect(() => {
+    if (isMobileMenuOpen) {
+      document.body.style.overflow = "hidden";
+    } else {
+      document.body.style.overflow = "unset";
+    }
+
+    // Очищаем при размонтировании компонента
+    return () => {
+      document.body.style.overflow = "unset";
+    };
+  }, [isMobileMenuOpen]);
 
   return (
     <>
@@ -49,21 +65,6 @@ export const Navbar = () => {
           </button>
         </div>
 
-        {/* Mobile menu */}
-        {isMobileMenuOpen && (
-          <div className="lg:hidden bg-white rounded-b-[18px] p-4 shadow-lg">
-            <div className="flex flex-col gap-4">
-              <NavLinks />
-              <div className="flex items-center justify-between pt-4 border-t">
-                <NavSelect />
-                <button className="px-[20px] py-[8px] text-white bg-accent rounded-[11px] font-medium text-sm">
-                  {t("navbar.btn")}
-                </button>
-              </div>
-            </div>
-          </div>
-        )}
-
         <div className="absolute bottom-[-25px] left-0 right-0 md:left-auto md:right-[20px]">
           <div className="flex justify-center lg:justify-end text-[14px] leading-[15px] font-semibold gap-[20px] items-center">
             <div>{t("navbar.info.time")}</div>
@@ -72,6 +73,46 @@ export const Navbar = () => {
           </div>
         </div>
       </div>
+
+      {/* Fullscreen Mobile Menu Popup */}
+      {isMobileMenuOpen && (
+        <div className="lg:hidden fixed inset-0 bg-white z-50 flex flex-col p-[25px] pt-[25px]">
+          {/* Header with close button */}
+          <div className="flex items-center justify-end mb-[30px] md:mb-[50px]">
+            <button
+              onClick={() => setIsMobileMenuOpen(false)}
+              className="w-[40px] h-[40px] flex items-center justify-center"
+            >
+              <img src={CloseIcon} className="w-[20px]" />
+            </button>
+          </div>
+
+          {/* Menu Content */}
+          <div className="flex flex-1 flex-col">
+            <NavLinks />
+            <div className="mt-[30px] flex flex-col gap-4">
+              {languages.map(({ code, name }) => (
+                <button
+                  key={code}
+                  onClick={() => setLanguage(code)}
+                  className={`text-left text-[18px] font-medium px-[4px] ${
+                    language === code ? "text-accent" : "text-gray-400"
+                  }`}
+                >
+                  {name}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          {/* Bottom Button */}
+          <div className="flex justify-center">
+            <button className="px-16 py-3 text-white bg-accent rounded-[11px] font-medium">
+              {t("navbar.btn")}
+            </button>
+          </div>
+        </div>
+      )}
     </>
   );
 };
