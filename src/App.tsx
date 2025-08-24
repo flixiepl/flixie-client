@@ -6,7 +6,7 @@ import {
   // FooterSection,
   PortfolioSection,
   ServicesSection,
-  // PricesSection,
+  PricesSection,
   WorkProcessSection,
 } from "./sections";
 
@@ -20,7 +20,7 @@ export const App = () => {
           <ServicesSection />
           <WorkProcessSection />
           <PortfolioSection />
-          {/* <PricesSection /> */}
+          <PricesSection />
         </SectionContainer>
       </Container>
       {/* <ContactSection /> */}

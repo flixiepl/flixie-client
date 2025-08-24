@@ -39,7 +39,7 @@ export const PricesSection = () => {
           accent: t(`${heading_prefix}.description.accent`),
         }}
       />
-      <div className="flex flex-wrap justify-center items-start gap-x-[100px] gap-y-[80px] max-w-[1200px] mx-auto">
+      <div className="grid grid-cols-2 md:grid-cols-3 gap-x-[0px] gap-y-[30px] sm:gap-y-[40px] md:gap-x-[100px] md:gap-y-[80px] max-w-[1200px] mx-auto [&>:last-child:nth-child(odd)]:col-span-2 md:[&>:last-child:nth-child(3n+1)]:col-start-2 md:[&>:last-child:nth-child(3n+1)]:col-span-1">
         {items.map((item, idx) => {
           return (
             <PriceItem
