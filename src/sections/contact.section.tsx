@@ -11,21 +11,21 @@ export const ContactSection = () => {
   return (
     <div className="bg-yellow">
       <ThickLine />
-      <div className="pt-[50px] pb-[120px]">
+      <div className="pt-[30px] pb-[50px] md:pt-[50px] md:pb-[120px]">
         <Container>
-          <div className="mx-auto text-center flex flex-col items-center gap-[10px] mb-[100px]">
-            <div className="text-[32px] font-semibold leading-[44px]">
+          <div className="mx-auto text-center flex flex-col items-center gap-[20px] md:gap-[10px] mb-[50px] md:mb-[100px]">
+            <div className="font-semibold text-[20px] leading-[24px] md:text-[32px] md:leading-[44px]">
               {t(`${heading_prefix}.title`)}
             </div>
             <div className="text-[18px] leading-[27px] whitespace-pre-line">
               {t(`${heading_prefix}.description`)}
             </div>
           </div>
-          <div className="flex flex-col items-end relative">
+          <div className="flex flex-col items-center lg:items-end relative">
             <ContactForm />
             <img
               src={FoxContactImg}
-              className="absolute top-[50px] right-[480px] z-1"
+              className="absolute top-[50px] lg:right-[340px] xl:right-[400px] 2xl:right-[480px] z-10 hidden lg:block"
             />
           </div>
         </Container>

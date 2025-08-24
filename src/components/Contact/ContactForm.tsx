@@ -25,8 +25,8 @@ export const ContactForm = () => {
   const form_fields: any[] = Object.entries(t(`${form_prefix}.fields`));
 
   return (
-    <div className="shadow-header rounded-[15px] bg-white max-w-[500px] p-[30px] flex flex-col justify-center w-full">
-      <div className="text-[24px] font-semibold leading-[31px] mb-[30px] text-center">
+    <div className="shadow-header rounded-[15px] bg-white max-w-[420px] sm:max-w-[500px] px-[15px] pt-[25px] pb-[20px] sm:p-[20px] flex flex-col justify-center w-full relative z-20">
+      <div className="font-semibold text-[20px] leading-[24px] mb-[25px] sm:text-[24px] sm:leading-[31px] sm:mb-[30px] text-center">
         {t(`${form_prefix}.title`)}
       </div>
       <form
@@ -45,7 +45,7 @@ export const ContactForm = () => {
 
         <input
           type="submit"
-          className="px-[45px] h-[38px] text-[18px] font-semibold leading-[22px] text-white bg-accent rounded-[10px] mx-auto mt-[20px]"
+          className="px-[30px] sm:px-[45px] py-[8px] text-[16px] leading-[19px] sm:text-[18px] sm:leading-[22px] font-semibold text-white bg-accent rounded-[10px] mx-auto mt-[20px]"
           value={t(`${form_prefix}.btn`)}
         />
       </form>
