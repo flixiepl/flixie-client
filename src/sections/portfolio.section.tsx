@@ -42,7 +42,7 @@ export const PortfolioSection = () => {
           accent: t(`${heading_prefix}.description.accent`),
         }}
       />
-      <div className="flex flex-wrap justify-center gap-[50px]">
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[20px] md:gap-[50px]">
         {item_labels.map((label, idx) => {
           return (
             <PortfolioItem
