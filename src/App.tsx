@@ -1,13 +1,13 @@
 import { Container, SectionContainer } from "./components";
 import {
   AboutUsSection,
+  HeroSection,
+  ServicesSection,
   // ContactSection,
   // FooterSection,
   // PortfolioSection,
   // PricesSection,
-  // WorkProcessSection,
-  HeroSection,
-  ServicesSection,
+  WorkProcessSection,
 } from "./sections";
 
 export const App = () => {
@@ -18,7 +18,7 @@ export const App = () => {
         <SectionContainer>
           <AboutUsSection />
           <ServicesSection />
-          {/* <WorkProcessSection /> */}
+          <WorkProcessSection />
           {/* <PortfolioSection /> */}
           {/* <PricesSection /> */}
         </SectionContainer>
