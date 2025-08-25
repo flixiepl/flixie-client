@@ -17,8 +17,17 @@ export const ContactForm = () => {
     formState: { errors },
   } = useForm<Inputs>();
 
-  const onSubmit = useCallback((data: Inputs) => {
-    console.log(data);
+  const onSubmit = useCallback(async (data: Inputs) => {
+    const server_url = import.meta.env.VITE_SERVER_URL;
+    const res = await fetch(`${server_url}/send`, {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify(data),
+    });
+
+    console.log(res);
   }, []);
 
   const form_prefix = "contact.form";
